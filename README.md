@@ -2,7 +2,7 @@
 
 # Guang Li (李广), Ph.D.
 
-**Associate Professor · Soybean Institute, Jilin Academy of Agricultural Sciences (JAAS)**  
+**Associate Research Fellow (副研究员) · Soybean Institute, Jilin Academy of Agricultural Sciences (JAAS)**  
 *Genomic Selection · Molecular Design Breeding · Multi-Omics Integration · Breeding Chip & Parental Selection*
 
 [![GitHub](https://img.shields.io/badge/GitHub-GuangLiQiuShi-181717?style=flat-square&logo=github)](https://github.com/GuangLiQiuShi)
@@ -15,7 +15,7 @@
 
 ## About Me | 个人简介
 
-**Guang Li (李广)**, born in December 1987, holds a Ph.D. and serves as an **Associate Professor** at the **Soybean Institute, Jilin Academy of Agricultural Sciences (吉林省农业科学院大豆研究所)**.
+**Guang Li (李广)**, born in December 1987, holds a Ph.D. and serves as an **Associate Research Fellow (副研究员)** at the **Soybean Institute, Jilin Academy of Agricultural Sciences (吉林省农业科学院大豆研究所)**.
 
 My research focuses on **soybean genomic selection (GS) and molecular design breeding**, targeting complex agronomic and quality traits including **yield and seed protein/oil content**. By integrating multi-omics datasets with genome-wide prediction, I have established an end-to-end molecular design breeding pipeline:
 
